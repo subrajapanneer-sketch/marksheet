@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HSE Mark Sheet</title>
+
+<style>
+
+@page{
+    size:A4;
+    margin:10mm;
+}
+
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background:#e5e5e5;
+}
+
+.marksheet{
+    width:210mm;
+    min-height:297mm;
+    background:#fff;
+    margin:auto;
+    border:2px solid #000;
+    padding:15px;
+    box-sizing:border-box;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.photo{
+    width:90px;
+    height:110px;
+    border:1px solid #000;
+    text-align:center;
+    line-height:110px;
+}
+
+.qr{
+    width:100px;
+    height:100px;
+    border:1px solid #000;
+    text-align:center;
+    line-height:100px;
+}
+
+.title{
+    text-align:center;
+    flex:1;
+    font-size:14px;
+    font-weight:bold;
+    line-height:1.6;
+}
+
+.candidate{
+    margin-top:10px;
+    border:1px solid #000;
+}
+
+.candidate table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.candidate td{
+    border:1px solid #000;
+    padding:6px;
+    font-size:13px;
+}
+
+.marks{
+    margin-top:10px;
+}
+
+.marks table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.marks th,
+.marks td{
+    border:1px solid #000;
+    padding:6px;
+    text-align:center;
+    font-size:13px;
+}
+
+.marks th{
+    background:#757571;
+}
+
+.info{
+    margin-top:10px;
+}
+
+.info table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.info td{
+    border:1px solid #000;
+    padding:6px;
+    font-size:13px;
+}
+
+.school{
+    margin-top:10px;
+}
+
+.school table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.school td{
+    border:1px solid #000;
+    padding:8px;
+    font-size:13px;
+}
+
+.note{
+    margin-top:20px;
+    text-align:justify;
+    font-size:12px;
+    line-height:1.6;
+}
+
+.signature{
+    margin-top:50px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.sign{
+    text-align:center;
+    width:200px;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    font-size:12px;
+    font-weight:bold;
+}
+.marksheet{
+    position:relative;
+}
+
+.marksheet::before{
+    content:"";
+    position:absolute;
+    top:35%;
+    left:25%;
+    width:300px;
+    height:300px;
+    background:url('seal.png');
+    background-size:contain;
+    background-repeat:no-repeat;
+    opacity:0.08;
+}
+.marksheet{
+    width:210mm;
+    min-height:297mm;
+    background:#c5c5c2;
+    border:1.5px solid #000;
+    padding:10mm;
+}
+
+<div class="marksheet">
+
+  <!-- Header -->
+  <div class="header">
+      <img class="photo">
+      <div class="title">
+          STATE BOARD OF SCHOOL EXAMINATIONS, TAMILNADU
+      </div>
+      <img class="qr">
+  </div>
+
+  <!-- Candidate Details -->
+  <table class="candidate-details">
+      <tr>
+          <td>Name of Candidate</td>
+          <td>SUBRAJA P</td>
+          <td>Session</td>
+          <td>MAR 2023</td>
+      </tr>
+  </table>
+
+  <!-- Main Marks Table -->
+  <table class="marks-table">
+      <tr>
+          <th rowspan="2">Subject</th>
+          <th rowspan="2">Theory</th>
+          <th rowspan="2">Practical</th>
+          <th rowspan="2">Internal</th>
+          <th colspan="2">Marks Obtained</th>
+      </tr>
+
+      <tr>
+          <th>Total</th>
+          <th>Result</th>
+      </tr>
+  </table>
+
+  <!-- Roll No / Register No -->
+  <table class="info-table">
+  </table>
+
+  <!-- School Name -->
+  <table class="school-table">
+  </table>
+
+  <!-- Tamil Note -->
+  <div class="tamil-note"></div>
+
+  <!-- English Note -->
+  <div class="english-note"></div>
+
+  <!-- Signature -->
+  <div class="signature-area"></div>
+
+</div>
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+td,th{
+    border:1px solid #000;
+    padding:4px;
+    font-size:12px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.photo{
+    width:80px;
+    height:100px;
+    border:1px solid #000;
+}
+
+.qr{
+    width:90px;
+    height:90px;
+    border:1px solid #000;
+}
+</style>
+</head>
+
+<body>
+
+<div class="marksheet">
+
+<div class="header">
+
+<div class="photo">
+PHOTO
+</div>
+
+<div class="title">
+STATE BOARD OF SCHOOL EXAMINATIONS, TAMILNADU<br>
+DIRECTORATE OF GOVERNMENT EXAMINATIONS, CHENNAI - 600006<br>
+HIGHER SECONDARY FIRST YEAR EXAMINATION
+</div>
+
+<div class="qr">
+QR CODE
+</div>
+
+</div>
+
+<div class="candidate">
+
+<table>
+
+<tr>
+<td width="20%">Candidate Name</td>
+<td width="30%">SUBRAJA P</td>
+
+<td width="20%">Session</td>
+<td width="30%">MAR 2023</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="marks">
+
+<table>
+    <style>
+        th{
+        background-color: rgb(99, 145, 116);
+        color:black;
+        padding: 10px;
+    }
+    td{
+        background-color:#f5f5f5;
+        padding: 10px;
+        text-align:center;
+    }
+    text-replace: nth(even){
+        background-color:#e6f2ff;
+    }
+    td:hover{
+    background-color:#a7a1a6;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+    </style>
+
+<tr>
+<th>Subject</th>
+<th>Theory</th>
+<th>Practical</th>
+<th>Internal</th>
+<th>Total</th>
+<th>Result</th>
+</tr>
+
+<tr>
+<td>Tamil</td>
+<td>79</td>
+<td>-</td>
+<td>10</td>
+<td>89</td>
+<td>P</td>
+</tr>
+
+<tr>
+<td>English</td>
+<td>72</td>
+<td>-</td>
+<td>10</td>
+<td>82</td>
+<td>P</td>
+</tr>
+
+<tr>
+<td>Physics</td>
+<td>57</td>
+<td>20</td>
+<td>10</td>
+<td>87</td>
+<td>P</td>
+</tr>
+
+<tr>
+<td>Chemistry</td>
+<td>51</td>
+<td>20</td>
+<td>10</td>
+<td>81</td>
+<td>P</td>
+</tr>
+
+<tr>
+<td>Computer Science</td>
+<td>62</td>
+<td>20</td>
+<td>10</td>
+<td>92</td>
+<td>P</td>
+</tr>
+
+<tr>
+<td>Mathematics</td>
+<td>67</td>
+<td>-</td>
+<td>10</td>
+<td>87</td>
+<td>P</td>
+</tr>
+
+<tr>
+<td colspan="4"><b>TOTAL MARKS</b></td>
+<td><b>518</b></td>
+<td><b>PASS</b></td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="info">
+
+<table>
+
+<tr>
+<td>Roll No</td>
+<td>3455395</td>
+
+<td>Register No</td>
+<td>2313455395</td>
+</tr>
+
+<tr>
+<td>Date of Birth</td>
+<td>26/10/2007</td>
+
+<td>Medium</td>
+<td>English</td>
+</tr>
+
+<tr>
+<td>EMIS ID</td>
+<td>1015906872</td>
+
+<td>Group Code</td>
+<td>2502</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="school">
+
+<table>
+
+<tr>
+<td>
+NAME OF THE SCHOOL<br><br>
+ST PAUL'S GIRLS HR SEC SCHOOL,
+MAYILADUTHURAI
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="note">
+
+<b>NOTE:</b><br><br>
+
+The candidates who appeared for the Higher Secondary
+First Year Examination will be issued only this statement
+of marks. This statement of marks is valid till the issue
+of the Higher Secondary Course Certificate.
+
+</div>
+
+<div class="signature">
+
+<div class="sign">
+<br><br><br>
+_________________<br>
+SIGNATURE OF THE CANDIDATE
+</div>
+
+<div class="sign">
+<br><br><br>
+_________________<br>
+MEMBER SECRETARY
+</div>
+
+</div>
+
+<div class="footer">
+STATE BOARD OF SCHOOL EXAMINATIONS (HR SEC) TAMILNADU
+</div>
+
+</div>
+
+</body>
+</html>
